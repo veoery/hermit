@@ -9,6 +9,7 @@ These docs describe the **0.2.0** code in this checkout.
 | Your goal | Start here | What you will produce |
 |---|---|---|
 | Use Codex, Claude Code or Copilot CLI as usual | [Record everyday sessions](guides/interactive.md) | A local history of prompts, replies, tools and selected files |
+| Turn recorded work into tasks | [Build a benchmark](guides/benchmark-construction.md) | Grouped tasks, inferred criteria, checks and run settings |
 | Run a complete training cycle without model access | [Quick Start](get-started/quickstart.md) | A changed adapter, held-out scores, and a host workspace |
 | Run with your model API | [First real-model training](get-started/first-model.md) | Acting calls, learner edits, and held-out evaluation on included data |
 | Run with your coding plan | [Harness evolution with your coding plan](tutorials/codex-plan.md) | A small benchmark run with Codex acting and learning |
@@ -49,6 +50,7 @@ faq
 :caption: User Guide
 
 guides/interactive
+guides/benchmark-construction
 framework/overview
 framework/adapter-lifecycle
 methods/index

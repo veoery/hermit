@@ -69,3 +69,5 @@ unchanged. It never reads terminal keystrokes or screen contents.
 A recording can have no `events.jsonl` if the agent never sends a callback. Recording support depends on the
 host version. The initial integrations target local Codex CLI 0.180, Claude Code 2.1 and Copilot CLI 1.0.129
 on macOS and Linux.
+
+When you have recorded a few examples, you can [build a benchmark](benchmark-construction.md).
