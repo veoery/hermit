@@ -25,6 +25,7 @@ def main(argv=None) -> int:
     for host in interactive:
         sub.add_parser(host, add_help=False, help=f"record a native {host} session [--record-file PATH] [agent args...]")
     sub.add_parser("sessions", help="list local session recordings")
+    sub.add_parser("benchmark", add_help=False, help="discover and package benchmarks from recorded sessions")
     for name, text in (("check", "check the settings before training"), ("train", "run the Trainer"),
                        ("eval", "evaluate one adapter on the test split")):
         p = sub.add_parser(name, help=text)
@@ -66,6 +67,9 @@ def main(argv=None) -> int:
     if argv and argv[0] in interactive:
         from hermit.interactive import launch
         return launch(argv[0], list(argv[1:]))
+    if argv and argv[0] == "benchmark":
+        from hermit.benchmarking import main as benchmark_main
+        return benchmark_main(list(argv[1:]))
     if argv and argv[0] == "backends":
         from hermit.agent.model.backends import main as backends_main
         return backends_main(list(argv[1:]))

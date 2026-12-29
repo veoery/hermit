@@ -4,6 +4,9 @@
 |---|---|
 | `hermit codex`, `hermit claude`, `hermit copilot` | [Record a native agent session](../guides/interactive.md) |
 | `hermit sessions` | List local recordings |
+| `hermit benchmark build --output DIR` | [Discover and export benchmarks](../guides/benchmark-construction.md) from recordings |
+| `hermit benchmark discover --output DIR` | Draft an editable plan |
+| `hermit benchmark pack PLAN --output DIR` | Validate and package a reviewed plan |
 | `hermit check --config run.yaml` | Check the settings before training |
 | `hermit train --config run.yaml` | Run the Trainer |
 | `hermit eval --config run.yaml --adapter ...` | Evaluate one adapter on the test split |
